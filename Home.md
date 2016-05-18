@@ -81,7 +81,7 @@ or
 
 ### 4. 删除工程
 ```http
-PUT /api/proj/{projId}
+DELETE /api/proj/{projId}
 ```
  response:
 
