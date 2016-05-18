@@ -6,7 +6,7 @@ BaseURL: http://123.56.75.4
 ### 1. 创建工程
 
 ```http
-POST /proj
+POST /api/proj
 ```
 
 | param  | type  | required |  description |
@@ -26,7 +26,7 @@ POST /proj
 
 ### 2. 获取工程
 ```http
-GET /proj/{projId}
+GET /api/proj/{projId}
 ```
 
  response:
@@ -55,7 +55,7 @@ or
 ```
 ### 3. 修改工程
 ```http
-PUT /proj/{projId}
+PUT /api/proj/{projId}
 ```
 | param  | type  | required |  description |
 |:------------- |:--------:|:------:| -------------:|
@@ -81,7 +81,7 @@ or
 
 ### 4. 删除工程
 ```http
-PUT /proj/{projId}
+PUT /api/proj/{projId}
 ```
  response:
 
@@ -101,7 +101,7 @@ or
 ```
 ### 5. 获取工程树
 ```http
-GET /proj/tree
+GET /api/proj/tree
 ```
 
  response:
