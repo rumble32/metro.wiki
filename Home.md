@@ -1,4 +1,3 @@
-
 # API文档
 
 BaseURL: http://123.56.75.4
@@ -21,7 +20,6 @@ POST /proj
 ```js
 {
   "errcode": 0,
-  "errmsg" : "",
   "projId" : 32,
 }
 ```
@@ -148,5 +146,3 @@ or
   "errmsg" : "工程结构异常",
 }
 ```
-
-
